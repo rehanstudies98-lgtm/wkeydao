@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WKEYDAO Token</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family:Arial;
+      background:linear-gradient(135deg,#140000,#3b0000);
+      color:white;
+    }
+    header{
+      display:flex;
+      align-items:center;
+      gap:15px;
+      padding:20px;
+      background:#8b0000;
+    }
+    header img{
+      height:50px;
+    }
+    .container{padding:20px;}
+    .card{
+      background:#1c0000;
+      padding:15px;
+      border-radius:10px;
+      margin-bottom:20px;
+    }
+    iframe{width:100%;border:none;border-radius:10px;}
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+      gap:15px;
+    }
+    .stat{
+      background:#2a0000;
+      padding:15px;
+      border-radius:8px;
+      text-align:center;
+    }
+    footer{
+      text-align:center;
+      font-size:12px;
+      opacity:0.6;
+      padding:15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png">
+  <h1>WKEYDAO TOKEN</h1>
+</header>
+
+<div class="container">
+
+  <!-- LIVE PRICE -->
+  <div class="card">
+    <h2>Live Price</h2>
+    <script src="https://s3.tradingview.com/external-embedding/embed-widget-single-quote.js">
+    {
+      "symbol": "MEXC:WKEYDAOUSDT",
+      "colorTheme": "dark",
+      "isTransparent": true,
+      "locale": "en"
+    }
+    </script>
+  </div>
+
+  <!-- MARKET CAP (manual supply, live price source same) -->
+  <div class="card">
+    <h2>Market Info</h2>
+    <div class="stats">
+      <div class="stat">
+        <h3>$11.50+</h3>
+        <p>Current Price</p>
+      </div>
+      <div class="stat">
+        <h3>10,000,000</h3>
+        <p>Circulating Supply</p>
+      </div>
+      <div class="stat">
+        <h3>$115,000,000</h3>
+        <p>Estimated Market Cap</p>
+      </div>
+    </div>
+    <p style="font-size:12px;opacity:0.6">
+      *Market cap = Price × Circulating Supply
+    </p>
+  </div>
+
+  <!-- LIVE CHART -->
+  <div class="card">
+    <h2>Live Chart</h2>
+    <iframe
+      height="420"
+      src="https://s.tradingview.com/widgetembed/?symbol=MEXC:WKEYDAOUSDT&interval=15&theme=dark">
+    </iframe>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 WKEYDAO • Informational Website
+</footer>
+
+</body>
+</html>
